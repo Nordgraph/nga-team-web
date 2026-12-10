@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="nga-web" content="ab89f21">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050505">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="NGA Team">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://huqhhtflfepguxifkzoq.supabase.co wss://huqhhtflfepguxifkzoq.supabase.co https://script.google.com https://script.googleusercontent.com https://www.googleapis.com; frame-src https://drive.google.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>NGA Team</title>
+<link rel="icon" href="nga-team-icon.ico">
+<link rel="stylesheet" href="style.css?v=ab89f21">
+</head>
+<body>
+<header class="appbar" id="side" hidden>
+  <div class="logo" data-v="board" title="NGA Team"></div>
+  <nav class="tnav" id="nav"></nav>
+  <div class="mebtn" id="meb"><span id="meav"></span><i id="medot" hidden></i></div>
+  <div class="mm" id="mm" hidden>
+    <div class="mm-who" id="who"></div>
+    <div class="mm-wal" id="topbar"></div>
+    <a id="bell">Уведомления<em id="nbell"></em></a>
+    <a data-v="profile">Профиль</a>
+    <a data-v="shop">Магазин Грейс</a>
+    <a data-v="admin" id="nav-admin" hidden>Админка</a>
+    <a id="settings">Настройки</a>
+    <div class="mm-ft"><span id="mename"></span><span class="sw" id="switch" hidden>Сменить аккаунт</span><span class="sw" id="logout">Выйти</span></div>
+    <div class="upd" id="upd" hidden></div>
+  </div>
+</header>
+
+<div class="mainw"><main class="main" id="main" hidden></main></div>
+<div id="layer"></div>
+
+<script src="vendor/supabase.js?v=ab89f21"></script>
+<script type="module" src="app.js?v=ab89f21"></script>
+</body>
+</html>
